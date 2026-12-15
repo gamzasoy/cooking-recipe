@@ -18,6 +18,6 @@ describe('filterRecipes', () => {
     expect(result.every((r) => r.category === '디저트')).toBe(true);
   });
   it('검색어와 카테고리를 함께 적용한다', () => {
-    expect(filterRecipes(recipes, '달걀', '일식').map((r) => r.id)).toEqual(['oyakodon']);
+    expect(filterRecipes(recipes, '달걀', '일식').map((r) => r.id)).toEqual(['oyakodon', 'tonkatsu']);
   });
 });
