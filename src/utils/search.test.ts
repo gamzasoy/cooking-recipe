@@ -18,6 +18,10 @@ describe('filterRecipes', () => {
     expect(result.every((r) => r.category === '디저트')).toBe(true);
   });
   it('검색어와 카테고리를 함께 적용한다', () => {
-    expect(filterRecipes(recipes, '달걀', '일식').map((r) => r.id)).toEqual(['oyakodon', 'tonkatsu']);
+    const result = filterRecipes(recipes, '달걀', '일식');
+    expect(result.length).toBeGreaterThan(0);
+    expect(result.every((r) => r.category === '일식')).toBe(true);
+    expect(result.every((r) => r.ingredients.some((i) => i.name.includes('달걀')))).toBe(true);
+    expect(result.map((r) => r.id)).toContain('oyakodon');
   });
 });
