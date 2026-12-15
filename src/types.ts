@@ -30,3 +30,13 @@ export interface Recipe {
   steps: Step[];
   tags: string[];
 }
+
+export const STORAGE_LOCATIONS = ['냉장', '냉동', '실온'] as const;
+export type StorageLocation = (typeof STORAGE_LOCATIONS)[number];
+
+/** 냉장고(재료 관리)에 등록된 재료 한 개 */
+export interface PantryItem {
+  id: string;
+  name: string;
+  location: StorageLocation;
+}
