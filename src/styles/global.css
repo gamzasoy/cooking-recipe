@@ -180,3 +180,29 @@ h1, h2, h3 { margin: 0; line-height: 1.3; }
 .suggest-title { font-weight: 700; }
 .suggest-meta { font-size: 0.8rem; color: var(--muted); }
 .suggest-missing { font-size: 0.82rem; color: var(--accent); margin-top: 2px; }
+
+/* Roulette */
+.roulette-filters { display: grid; gap: 12px; }
+.roulette-filters .chips { margin-bottom: 0; }
+.toggle { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--accent); }
+.roulette-stage { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 8px 0 24px; }
+.wheel-wrap { position: relative; width: min(82vw, 360px); aspect-ratio: 1; }
+.wheel { width: 100%; height: 100%; display: block; border-radius: 50%; box-shadow: var(--shadow); }
+.pointer { position: absolute; top: -6px; left: 50%; transform: translateX(-50%); z-index: 2; width: 0; height: 0; border-left: 14px solid transparent; border-right: 14px solid transparent; border-top: 26px solid var(--heart); filter: drop-shadow(0 2px 2px rgba(0,0,0,0.25)); }
+.spin-btn { border: none; border-radius: 999px; padding: 14px 40px; background: var(--accent); color: #fff; font-weight: 800; font-size: 1.1rem; box-shadow: var(--shadow); }
+.spin-btn:disabled { opacity: 0.5; }
+.link-btn { border: none; background: none; color: var(--muted); font-weight: 600; text-decoration: underline; }
+.roulette-result { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; animation: pulse 0.6s ease-out 1; }
+.result-label { color: var(--muted); font-weight: 600; margin: 0; }
+.result-title { font-size: 1.6rem; }
+.suggest-thumb.big { width: 96px; height: 96px; font-size: 3rem; border-radius: 24px; margin: 6px 0; }
+.result-actions { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; justify-content: center; }
+.add-btn.link { display: inline-block; text-decoration: none; padding: 12px 24px; line-height: 1.2; }
+
+/* Nav: keep labels on one line on narrow phones */
+.brand, .nav-links a { white-space: nowrap; }
+@media (max-width: 420px) {
+  .brand { font-size: 1rem; }
+  .nav-links a { padding: 6px 8px; font-size: 0.9rem; }
+}
