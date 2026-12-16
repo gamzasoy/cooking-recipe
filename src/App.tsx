@@ -6,6 +6,7 @@ import { HomePage } from './pages/HomePage';
 import { RecipeDetailPage } from './pages/RecipeDetailPage';
 import { FavoritesPage } from './pages/FavoritesPage';
 import { PantryPage } from './pages/PantryPage';
+import { RoulettePage } from './pages/RoulettePage';
 import { ScrollToTop } from './components/ScrollToTop';
 
 export function AppRoutes() {
@@ -19,6 +20,7 @@ export function AppRoutes() {
           <Route path="/recipe/:id" element={<RecipeDetailPage />} />
           <Route path="/favorites" element={<FavoritesPage />} />
           <Route path="/pantry" element={<PantryPage />} />
+          <Route path="/roulette" element={<RoulettePage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </PantryProvider>

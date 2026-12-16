@@ -9,6 +9,7 @@ export function NavBar() {
         <NavLink to="/" className="brand">🍳 오늘의 레시피</NavLink>
         <nav className="nav-links">
           <NavLink to="/" end>홈</NavLink>
+          <NavLink to="/roulette">룰렛</NavLink>
           <NavLink to="/pantry">냉장고</NavLink>
           <NavLink to="/favorites">
             즐겨찾기{favorites.length > 0 && <span className="badge">{favorites.length}</span>}
