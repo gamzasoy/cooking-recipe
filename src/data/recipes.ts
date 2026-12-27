@@ -4658,6 +4658,38 @@ export const recipes: Recipe[] = [
     ],
     tags: ['디저트', '크레이프', '간식'],
   },
+  {
+    id: 'ganjang-bibim-guksu',
+    title: '간장비빔국수',
+    description: '간장과 식초, 참치액젓으로 맛낸 새콤짭짤한 비빔국수. 노른자를 올려 고소하게 비벼 먹어요.',
+    emoji: '🍜',
+    category: '한식',
+    difficulty: '쉬움',
+    cookTimeMinutes: 15,
+    baseServings: 2,
+    ingredients: [
+      { name: '소면', amount: 200, unit: 'g' },
+      { name: '청양고추', amount: 2, unit: '개' },
+      { name: '김', amount: 1, unit: '장' },
+      { name: '달걀노른자', amount: 1, unit: '개' },
+      { name: '간장', amount: 4, unit: '큰술' },
+      { name: '설탕', amount: 1, unit: '큰술' },
+      { name: '다진 마늘', amount: 1, unit: '큰술' },
+      { name: '식초', amount: 1, unit: '큰술' },
+      { name: '참치액젓', amount: 1, unit: '큰술' },
+      { name: '고춧가루', amount: 1, unit: '큰술' },
+      { name: '참기름', amount: 1, unit: '큰술' },
+      { name: '후추', amount: null, unit: '약간' },
+    ],
+    steps: [
+      { text: '끓는 물에 소면을 넣고 포장지 시간대로 삶은 뒤 찬물에 여러 번 헹궈 전분기와 물기를 뺍니다.', timerSeconds: 180 },
+      { text: '청양고추는 송송 썰고, 김은 잘게 부숩니다.' },
+      { text: '볼에 간장, 설탕, 다진 마늘, 식초, 참치액젓, 고춧가루, 참기름, 후추를 넣고 섞어 양념장을 만듭니다.' },
+      { text: '소면에 양념장을 넣고 젓가락으로 고루 비빕니다.' },
+      { text: '그릇에 담고 노른자, 청양고추, 김을 올려 냅니다.' },
+    ],
+    tags: ['국수', '비빔', '한식'],
+  },
 ];
 
 export function getRecipeById(id: string): Recipe | undefined {
